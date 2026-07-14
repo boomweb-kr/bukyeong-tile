@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>온천장 타일 깨짐 수리·교체 전문 | 부경타일센터</title>
+  <meta name="description" content="온천장 타일 깨짐, 원인 분석부터 부분 교체·방수 점검·마감까지. 부산·경남 전지역 출장, 무료 견적 상담. 부경타일센터.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+    :root{
+      --navy:#0e2a47; --navy-d:#0a1f34; --blue:#1667c9; --blue-l:#2f8ae6;
+      --gold:#d8a94a; --ok:#16a34a;
+      --ink:#101822; --ink2:#39485a; --muted:#6b7a8d; --line:#e4e9f0;
+      --bg:#f5f8fc; --card:#ffffff;
+      --r:16px; --r-sm:12px; --btn-r:12px;
+      --sh:0 6px 22px rgba(14,42,71,.08); --sh-lg:0 20px 50px rgba(14,42,71,.16);
+      --maxw:1120px;
+      --font:'Noto Sans KR',system-ui,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);background:var(--bg);line-height:1.72;font-size:16.5px;font-family:var(--font);-webkit-font-smoothing:antialiased}
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit;text-decoration:none}
+    h1,h2,h3{line-height:1.32;letter-spacing:-.02em;margin:0 0 .5em;font-weight:900;word-break:keep-all}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px;width:100%}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.86rem;font-weight:700;letter-spacing:.02em;color:var(--blue);margin-bottom:12px}
+    .eyebrow::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--gold)}
+
+    /* utility bar */
+    .util{background:var(--navy-d);color:#cdd9e6;font-size:.84rem}
+    .util .container{display:flex;gap:8px 20px;align-items:center;justify-content:space-between;padding:8px 20px;flex-wrap:wrap}
+    .util b{color:#fff}
+    .util a{color:#fff;font-weight:700}
+
+    /* header */
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    .site-header .bar{max-width:var(--maxw);margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
+    .brand{font-weight:900;font-size:1.22rem;color:var(--navy);display:flex;align-items:center;gap:9px}
+    .brand .dot{width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(216,169,74,.22)}
+    .nav-cta{margin-left:auto;display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;font-weight:800;padding:11px 20px;border-radius:999px;font-size:.95rem;box-shadow:0 8px 20px rgba(22,103,201,.28)}
+    .nav-cta svg{width:16px;height:16px}
+    @media(max-width:600px){.brand{font-size:1.06rem}.nav-cta span{display:none}.nav-cta{padding:11px 14px}}
+
+    /* hero */
+    .hero{position:relative;isolation:isolate;color:#fff;overflow:hidden;background:var(--navy)}
+    .hero .bgimg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transform:scale(1.02)}
+    .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,rgba(10,31,52,.94) 38%,rgba(10,31,52,.62) 100%)}
+    .hero .container{padding:64px 20px 60px}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eaf1f8;font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+    .hero h1{font-size:clamp(2rem,5vw,3.15rem);color:#fff;margin:0 0 16px;letter-spacing:-.03em}
+    .hero h1 .hl{color:var(--gold)}
+    .hero .lead{font-size:clamp(1.02rem,1.9vw,1.18rem);color:#d7e2ee;max-width:620px;margin:0 0 26px}
+    .hero .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+    .btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;padding:15px 26px;border-radius:var(--btn-r);font-size:1.04rem;transition:transform .15s,box-shadow .15s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn svg{width:19px;height:19px;flex:none}
+    .btn-call{background:#fff;color:var(--navy);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+    .btn-call .ph{color:var(--blue)}
+    .btn-kakao{background:#FEE500;color:#3a1d1d;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+    .btn-outline{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+    .btn-outline:hover{background:rgba(255,255,255,.16)}
+    .cta-band .btn-outline{border-color:rgba(255,255,255,.6)}
+    .hero .chips{display:flex;flex-wrap:wrap;gap:10px 18px}
+    .hero .chips span{display:inline-flex;align-items:center;gap:7px;font-size:.94rem;color:#e7eef6;font-weight:600}
+    .hero .chips span::before{content:"";width:19px;height:19px;flex:none;border-radius:50%;background:var(--ok);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");background-size:12px;background-repeat:no-repeat;background-position:center}
+
+    /* trust strip */
+    .trustbar{background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+    .trustbar .grid{max-width:var(--maxw);margin:0 auto;padding:22px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}
+    .trustbar .t .n{font-size:1.6rem;font-weight:900;color:var(--navy);line-height:1.1}
+    .trustbar .t .l{font-size:.82rem;color:var(--muted);margin-top:3px}
+    @media(max-width:640px){.trustbar .grid{grid-template-columns:repeat(2,1fr);gap:18px 14px}}
+
+    main{padding:56px 0 40px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:36px 34px;margin:0 0 24px;box-shadow:var(--sh)}
+    .card h2{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--navy);position:relative;padding-left:16px}
+    .card h2::before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:5px;border-radius:3px;background:linear-gradient(var(--blue),var(--navy))}
+    .prose{color:var(--ink2)}
+    .prose p{margin:.6em 0}.prose strong{color:var(--navy)}
+
+    /* features */
+    .features .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:8px}
+    .feat{background:linear-gradient(180deg,#fff,#f3f7fc);border:1px solid var(--line);border-radius:var(--r-sm);padding:26px 22px;transition:transform .2s,box-shadow .2s}
+    .feat:hover{transform:translateY(-4px);box-shadow:var(--sh-lg)}
+    .feat .ic{width:48px;height:48px;border-radius:12px;background:var(--blue);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+    .feat .ic svg{width:24px;height:24px;stroke:#fff}
+    .feat b{display:block;font-size:1.05rem;color:var(--navy);margin-bottom:5px}
+    .feat span{color:var(--muted);font-size:.94rem}
+
+    /* steps */
+    .steps ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+    .steps li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+    .steps li:last-child{border-bottom:0}
+    .snum{flex:none;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+    .steps b{display:block;color:var(--navy);margin-bottom:2px}
+    .steps span{color:var(--ink2)}
+
+    /* promise / trust section */
+    .promise{background:linear-gradient(135deg,var(--navy),var(--navy-d));color:#eaf1f8;border:0}
+    .promise h2{color:#fff}.promise h2::before{background:var(--gold)}
+    .promise .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:8px}
+    .promise .p{display:flex;gap:13px;align-items:flex-start}
+    .promise .p .ck{flex:none;width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center}
+    .promise .p .ck svg{width:17px;height:17px;stroke:var(--gold)}
+    .promise .p b{display:block;color:#fff;font-size:1.02rem}
+    .promise .p span{color:#b9c9d9;font-size:.92rem}
+
+    /* gallery */
+    .gallery h2{color:var(--navy);position:relative;padding-left:16px;font-size:clamp(1.4rem,2.6vw,1.85rem)}
+    .gallery h2::before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:5px;border-radius:3px;background:linear-gradient(var(--blue),var(--navy))}
+    .gallery .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:8px}
+    .gallery figure{margin:0;border-radius:var(--r-sm);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);position:relative}
+    .gallery figure .tag{position:absolute;left:10px;top:10px;background:rgba(14,42,71,.86);color:#fff;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px}
+    .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+    .gallery figure:hover img{transform:scale(1.06)}
+
+    /* faq */
+    .faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:2px 22px;margin-bottom:12px}
+    .faq summary{cursor:pointer;font-weight:700;color:var(--navy);padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";color:var(--blue);font-size:1.5rem;font-weight:400;line-height:1}
+    .faq details[open] summary::after{content:"–"}
+    .faq details p{margin:0 0 18px;color:var(--ink2)}
+
+    /* contact */
+    .contact .rows{display:grid;gap:12px;margin-top:8px}
+    .contact .rows div{display:flex;gap:14px}
+    .contact .rows b{color:var(--navy);min-width:88px}
+    .contact .rows span,.contact .rows a{color:var(--ink2)}
+    .map{margin-top:20px;border-radius:var(--r-sm);overflow:hidden;border:1px solid var(--line)}
+    .map iframe{display:block;width:100%;height:320px;border:0}
+
+    /* cta band */
+    .cta-band{text-align:center;background:radial-gradient(120% 160% at 15% -20%,var(--blue),var(--navy) 62%);color:#fff;border-radius:22px;padding:56px 26px;margin:8px 0 0;box-shadow:var(--sh-lg)}
+    .cta-band h2{color:#fff;font-size:clamp(1.5rem,3vw,2.05rem);margin-bottom:10px}
+    .cta-band p{color:#cfe0f1;margin:0 0 24px}
+    .cta-band .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+    /* footer */
+    .site-footer{background:var(--navy-d);color:#9fb0c2;padding:44px 0 40px;margin-top:56px;font-size:.92rem}
+    .site-footer strong{display:block;color:#fff;font-size:1.15rem;margin-bottom:8px}
+    .site-footer .container>span{display:block;margin:2px 0}
+    .site-footer small{display:block;margin-top:14px;color:#5f7386}
+
+    /* floating + sticky mobile bar */
+    .float{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:80;display:flex;flex-direction:column;gap:10px}
+    .float a{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-lg)}
+    .float .fk{background:#FEE500}.float .fc{background:var(--blue)}
+    .float svg{width:26px;height:26px}
+    .mbar{position:fixed;left:0;right:0;bottom:0;z-index:85;display:none;grid-template-columns:1fr;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(14,42,71,.12)}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 8px;font-weight:800}
+    .mbar .c{color:#fff;background:var(--blue)}.mbar .k{color:#3a1d1d;background:#FEE500}
+    .mbar svg{width:18px;height:18px}
+    @media(max-width:600px){.mbar{display:grid}.float{bottom:calc(70px + env(safe-area-inset-bottom))}body{padding-bottom:56px}}
+  </style>
+</head>
+<body>
+  <div class="util"><div class="container"><span>부산·경남 전지역 출장 시공 · <b>연중무휴 08:00–20:00</b></span><span>무료 견적 상담 <a href="tel:01093713125">010-9371-3125</a></span></div></div>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#"><span class="dot"></span>부경타일센터</a>
+      <a class="nav-cta" href="tel:01093713125"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg><span>010-9371-3125</span></a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="bgimg" style="background-image:url('https://pixabay.com/get/g1ba04f4034ac48ba81f8126485c1cdb916f61d36e2fd6b8741492a54294aae7b7ca202da17beebc9c811418fd0eacdb23b05aa383334d5907602c82ed93a0d27_1280.jpg')"></div>
+    <div class="container">
+      <span class="hero-badge">📍 온천장 · 타일 깨짐 수리 전문</span>
+      <h1>온천장 타일 깨짐,<br><span class="hl">원인부터 진단</span>하는 시공 전문가</h1>
+      <p class="lead">깨진 타일, 무조건 전체 교체하지 않습니다. 부경타일센터는 부산·경남 현장 경험으로 파손 원인을 먼저 파악하고 필요한 범위만 시공해 비용을 아껴드립니다.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:01093713125"><svg class="ph" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>전화 상담 010-9371-3125</a>
+        <a class="btn btn-outline" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>사진으로 견적 문의</a>
+      </div>
+      <div class="chips"><span>무료 견적</span><span>당일 현장 확인</span><span>방수·바탕면 점검</span><span>시공 후 A/S 안내</span></div>
+    </div>
+  </section>
+
+  <div class="trustbar"><div class="grid">
+    <div class="t"><div class="n">168곳</div><div class="l">부산·경남 서비스 지역</div></div>
+    <div class="t"><div class="n">연중무휴</div><div class="l">08:00–20:00 상담</div></div>
+    <div class="t"><div class="n">원인 분석</div><div class="l">재발 방지 시공</div></div>
+    <div class="t"><div class="n">부분 교체</div><div class="l">불필요한 공사 최소화</div></div>
+  </div></div>
+
+  <main class="container">
+    <section class="card">
+      <span class="eyebrow">타일 깨짐 수리</span>
+      <h2>온천장 타일 깨짐, 이렇게 해결합니다</h2>
+      <div class="prose"><p>욕실·화장실·주방·현관·베란다·상업공간 타일 시공과 보수, 교체, 줄눈 시공을 부산·경남 현장에 맞춰 제공합니다. 한두 장 파손이라면 부분 교체로, 바탕면 손상이 넓다면 안전한 재시공으로 — 현장 확인 후 가장 합리적인 방법만 제안합니다.</p></div>
+    </section>
+
+    <section class="features card">
+      <h2>왜 부경타일센터인가</h2>
+      <div class="grid">
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div><b>원인부터 진단</b><span>충격·들뜸·습기·노후 등 파손 원인을 먼저 찾아 재발을 막습니다.</span></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><b>방수·바탕면 점검</b><span>욕실 타일 교체 시 방수층·물 흐름까지 함께 확인합니다.</span></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M5 8h9a3 3 0 010 6H6"/></svg></div><b>부분 교체로 비용 절감</b><span>필요한 범위만 시공해 불필요한 공사비를 줄여드립니다.</span></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M15 9h.01M9 13h.01M15 13h.01"/></svg></div><b>보수~리모델링 대응</b><span>부분 보수부터 전체 리모델링까지 한 곳에서 해결합니다.</span></div>
+      </div>
+    </section>
+
+    <section class="steps card">
+      <span class="eyebrow">이용 절차</span>
+      <h2>상담부터 A/S까지 5단계</h2>
+      <ol>
+        <li><span class="snum">1</span><div><b>전화 또는 사진 상담</b><span>깨진 위치·크기·원인을 알려주시면 빠른 견적 방향을 안내합니다.</span></div></li>
+        <li><span class="snum">2</span><div><b>현장 방문 확인</b><span>타일 손상 원인, 바탕면·방수·주변 타일 상태를 종합 점검합니다.</span></div></li>
+        <li><span class="snum">3</span><div><b>시공 방법·견적 제시</b><span>부분 교체 가능 여부, 자재, 일정, 공사비를 명확히 설명합니다.</span></div></li>
+        <li><span class="snum">4</span><div><b>바탕 작업·타일 시공</b><span>바탕면 정리→접착→타일 배치→줄눈까지 순서대로 마무리합니다.</span></div></li>
+        <li><span class="snum">5</span><div><b>마감 확인·A/S 상담</b><span>밀착도·줄눈·물 흐름을 확인하고 관리법과 A/S를 안내합니다.</span></div></li>
+      </ol>
+    </section>
+
+    <section class="card promise">
+      <h2>고객과의 약속</h2>
+      <div class="grid">
+        <div class="p"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>무료 견적</b><span>현장 확인 후 명확한 견적, 불필요한 공정은 제외합니다.</span></div></div>
+        <div class="p"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>원인 중심 시공</b><span>깨진 곳만 덮지 않고 근본 원인을 해결합니다.</span></div></div>
+        <div class="p"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>자재 조화</b><span>기존 타일의 색·무늬·규격을 맞춰 티 안 나게 교체합니다.</span></div></div>
+        <div class="p"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>시공 후 관리 안내</b><span>양생·청소·줄눈 관리법과 A/S 연락처를 함께 드립니다.</span></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>왜 타일이 깨질까? 파손의 주요 원인</h2>
+      <div class="prose"><p>가장 흔한 원인은 <strong>충격</strong>이지만, 시공 초기 바탕면 준비가 부실해 <strong>타일이 들뜨거나 금이 가는 경우</strong>도 많습니다. 습도가 높은 지역에서는 <strong>수분 침투로 인한 바탕면 부풀음</strong>이 파손을 가속하고, <strong>노후 시공(10년 이상)</strong>이나 <strong>구조 변동(진동·침하)</strong>도 원인이 됩니다. 부경타일센터는 깨진 타일만 교체하지 않고 근본 원인을 파악해 재발을 방지합니다.</p></div>
+    </section>
+
+    <section class="gallery">
+      <h2>시공 사례</h2>
+      <div class="grid">
+        <figure><span class="tag">욕실 타일</span><img src="https://pixabay.com/get/gd55adf76802e4a71d86a41c69ac74df09bb1839eb3ea67ba7125cdfde3e89a3774a1ff9ffeea8463f0d32d262d0cee787afbe3e6ec768af5fb405ae247a011c8_1280.jpg" alt="욕실 타일 시공 사례" loading="lazy"></figure>
+        <figure><span class="tag">주방 타일</span><img src="https://pixabay.com/get/g33f0d49d142210b5a95948cacb7914cf706bb8327fb75d7ad1069392596058994408054cb60d6da7ddc078b7098d17fac9c525281a87d65eb9ada27731e29a1f_1280.jpg" alt="주방 타일 시공 사례" loading="lazy"></figure>
+        <figure><span class="tag">현관 타일</span><img src="https://pixabay.com/get/ge54a64dac8f4c832f6b6a281047b669ea6f1ee08c905c74b27f762e1ae98556f86a00b6cc49e8528e829b45f57fac12d294bb4a32700a3ccb8cc0dc6628e1575_1280.jpg" alt="현관 타일 시공 사례" loading="lazy"></figure>
+        <figure><span class="tag">줄눈 시공</span><img src="https://pixabay.com/get/g1c9b62f0122640d0d115c0d17af29faaeca58a7f2d0e745039edf72ea5c526f0dd12ea9c4676da7d3ffcf055baebd7c9d557a06b6875db9f84c8a17e9edaf9c4_1280.jpg" alt="줄눈 시공 사례" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="faq card" style="margin-top:24px">
+      <h2>자주 묻는 질문</h2>
+      <details open><summary>타일이 깨졌는데 꼭 전체 교체를 해야 하나요?</summary><p>아닙니다. 손상이 1~2장에 그친다면 해당 부위만 교체하는 부분 시공이 가능합니다. 현장 확인 후 바탕면과 주변 타일 상태를 점검한 뒤 안전한 방법을 제안해드립니다.</p></details>
+      <details><summary>온천장에서 빠르게 상담받을 수 있나요?</summary><p>예, 부산 전지역으로 1~2일 내 출장 상담이 가능합니다. 전화나 사진 상담 후 현장 확인 일정을 함께 정합니다.</p></details>
+      <details><summary>욕실 타일이 깨져도 방수를 함께 확인하나요?</summary><p>네, 욕실·화장실 타일 깨짐은 방수층 상태와 물 흐름을 함께 점검하고 필요하면 바탕면 방수 보강도 권장합니다.</p></details>
+      <details><summary>교체한 타일이 주변과 색이 안 맞으면요?</summary><p>기존 타일의 제품·색상·무늬를 파악해 최대한 같은 규격으로 교체합니다. 정확한 일치가 어렵다면 조화로운 대안을 제안해드립니다.</p></details>
+    </section>
+
+    <section class="contact card" id="contact">
+      <h2>오시는 길 · 문의</h2>
+      <div class="rows">
+        <div><b>전화</b><a href="tel:01093713125">010-9371-3125</a></div>
+        <div><b>서비스 지역</b><span>부산 전지역(부산진구·해운대·수영·동래·금정·남구·사상·북구·사하·강서·기장 등) · 경남 김해·장유·율하·진영</span></div>
+        <div><b>영업시간</b><span>연중무휴 08:00–20:00</span></div>
+        <div><b>결제</b><span>현금·계좌이체·카드 결제 상담 가능</span></div>
+      </div>
+      <div class="map"><iframe title="부경타일센터 오시는 길" src="https://www.google.com/maps?q=%EB%B6%80%EC%82%B0%C2%B7%EA%B2%BD%EB%82%A8%20%EC%B6%9C%EC%9E%A5%20%EC%8B%9C%EA%B3%B5&z=12&output=embed" loading="lazy" allowfullscreen></iframe></div>
+    </section>
+
+    <section class="cta-band">
+      <h2>온천장 타일 깨짐, 지금 바로 문의하세요</h2>
+      <p>사진 한 장이면 빠른 견적 방향을 안내해드립니다.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:01093713125"><svg class="ph" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>전화 상담 010-9371-3125</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container">
+    <strong>부경타일센터</strong>
+    <span>부산·경남 출장 시공 · 타일 시공/보수/교체 · 욕실 리모델링 · 줄눈 시공</span>
+    <span>Tel. 010-9371-3125 · 연중무휴 08:00–20:00</span>
+    <small>© 부경타일센터. All rights reserved.</small>
+  </div></footer>
+
+  <div class="float">
+    <a class="fc" href="tel:01093713125" aria-label="전화"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg></a>
+  </div>
+  <div class="mbar">
+    <a class="c" href="tel:01093713125"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>전화 상담 010-9371-3125</a>
+  </div>
+</body>
+</html>
